@@ -16,3 +16,7 @@ mobile/.env
 .DS_Store
 Thumbs.db
 node_modules
+
+.env
+*.env
+root.env
