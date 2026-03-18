@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "S.O.S City",
+    "slug": "sos-city",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./asssets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#5C6BC0"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#5C6BC0"
+      },
+      "package": "com.soscity.app"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.soscity.app"
+    },
+    "plugins": [
+      "expo-location"
+    ],
+    "scheme": "soscity"
+  }
+}

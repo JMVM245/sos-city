@@ -1,0 +1,335 @@
+/* ============================================================
+   SOS City — admin-panel.css
+   Estilos del panel de administración
+   ============================================================ */
+
+.admin-login {
+  min-height: 100vh;
+  background: #0f1117;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.admin-login__card {
+  background: #161b27;
+  border: 1px solid #1e2535;
+  border-radius: 16px;
+  padding: 36px 32px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 24px 64px rgba(0,0,0,0.4);
+  text-align: center;
+}
+
+.admin-login__icon {
+  width: 60px;
+  height: 60px;
+  background: #1e293b;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  margin: 0 auto 14px;
+  border: 1px solid #2d3748;
+}
+
+.admin-login__title { color: #f1f5f9; font-size: 20px; font-weight: 700; margin: 0 0 4px; }
+.admin-login__sub   { color: #64748b; font-size: 13px; margin-bottom: 28px; }
+
+/* ── Layout principal ── */
+.admin-panel {
+  min-height: 100vh;
+  background: #0f1117;
+}
+
+.admin-nav {
+  background: #161b27;
+  border-bottom: 1px solid #1e2535;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.admin-nav__brand {
+  color: #f1f5f9;
+  font-weight: 700;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-nav__stats {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.admin-stat-pill {
+  background: #1e293b;
+  border: 1px solid #2d3748;
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 12px;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.admin-stat-pill span { color: #f1f5f9; font-weight: 700; }
+
+.admin-body { max-width: 1000px; margin: 0 auto; padding: 24px; }
+
+/* ── Tabs ── */
+.admin-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 20px;
+  background: #161b27;
+  border: 1px solid #1e2535;
+  border-radius: 10px;
+  padding: 5px;
+  width: fit-content;
+}
+
+.admin-tab {
+  padding: 8px 16px;
+  border-radius: 7px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.15s;
+  font-family: inherit;
+  color: #64748b;
+  background: transparent;
+}
+
+.admin-tab--active {
+  background: #1e293b;
+  color: #f1f5f9;
+}
+.admin-tab:hover:not(.admin-tab--active) { color: #94a3b8; }
+
+/* ── Card genérica ── */
+.admin-card {
+  background: #161b27;
+  border: 1px solid #1e2535;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.admin-card__header {
+  padding: 14px 20px;
+  border-bottom: 1px solid #1e2535;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.admin-card__title {
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.admin-card__count {
+  color: #475569;
+  font-size: 12px;
+}
+
+/* ── Formulario generar código ── */
+.gen-form {
+  padding: 20px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.gen-form__field { display: flex; flex-direction: column; gap: 5px; flex: 1; min-width: 160px; }
+.gen-form__label { color: #64748b; font-size: 11px; font-weight: 600; }
+
+.gen-form__count-row { display: flex; align-items: center; gap: 8px; }
+.gen-form__count-label { color: #64748b; font-size: 12px; white-space: nowrap; }
+.gen-form__count-input {
+  width: 60px;
+  background: #0f1117;
+  border: 1px solid #2d3748;
+  border-radius: 8px;
+  padding: 8px 10px;
+  color: #f1f5f9;
+  font-size: 13px;
+  outline: none;
+  text-align: center;
+  font-family: inherit;
+}
+
+/* ── Input admin ── */
+.admin-input {
+  background: #0f1117;
+  border: 1px solid #2d3748;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #f1f5f9;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+}
+.admin-input:focus { border-color: #4f46e5; }
+.admin-input::placeholder { color: #334155; }
+
+/* ── Botones admin ── */
+.btn-admin-primary {
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family: inherit;
+  white-space: nowrap;
+}
+.btn-admin-primary:hover:not(:disabled) { background: #4338ca; }
+.btn-admin-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-admin-danger {
+  background: transparent;
+  border: 1px solid #3f1515;
+  color: #f87171;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+  font-family: inherit;
+}
+.btn-admin-danger:hover { background: #1f0a0a; border-color: #7f1d1d; }
+
+.btn-admin-reset {
+  background: transparent;
+  border: 1px solid #1e3a5f;
+  color: #60a5fa;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+  font-family: inherit;
+  white-space: nowrap;
+}
+.btn-admin-reset:hover { background: #0a1a2e; }
+.btn-admin-reset:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* ── Mensaje feedback ── */
+.admin-msg {
+  margin: 0 20px 16px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+.admin-msg--success { background: #052e16; border: 1px solid #166534; color: #4ade80; }
+.admin-msg--error   { background: #1f0a0a; border: 1px solid #3f1515; color: #f87171; }
+
+/* ── Filas de lista ── */
+.admin-row {
+  padding: 14px 20px;
+  border-bottom: 1px solid #1a2030;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  transition: background 0.15s;
+}
+.admin-row:last-child { border-bottom: none; }
+.admin-row:hover { background: #1a2030; }
+
+.admin-row__code {
+  font-family: monospace;
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 0.15em;
+  color: #f1f5f9;
+}
+
+.admin-row__code--used { color: #334155; }
+
+.admin-row__meta { color: #475569; font-size: 12px; margin-top: 2px; }
+
+.admin-row__right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.badge-available {
+  background: #052e16;
+  border: 1px solid #166534;
+  color: #4ade80;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.badge-used {
+  background: #1e293b;
+  border: 1px solid #2d3748;
+  color: #475569;
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.admin-row__name  { color: #f1f5f9; font-weight: 600; font-size: 14px; }
+.admin-row__email { color: #64748b; font-size: 12px; margin-top: 2px; }
+
+/* ── Reset password section ── */
+.reset-section {
+  background: #161b27;
+  border: 1px solid #1e2535;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.reset-section__title {
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.reset-section__row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* ── Empty ── */
+.admin-empty {
+  padding: 32px;
+  text-align: center;
+  color: #334155;
+  font-size: 13px;
+}

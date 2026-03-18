@@ -1,0 +1,334 @@
+/* ============================================================
+   SOS City — themes.css
+   Variables CSS para modo oscuro (negro+azul) y claro (blanco+azul)
+   Se activan con el atributo data-theme en <html>
+   ============================================================ */
+
+/* ── MODO OSCURO (negro + azul) — por defecto ── */
+[data-theme="dark"] {
+  /* Fondos */
+  --bg-page:      #0a0e1a;
+  --bg-surface:   #111827;
+  --bg-elevated:  #1a2236;
+  --bg-hover:     #1e2a3d;
+  --bg-input:     #0d1220;
+
+  /* Azul primario */
+  --color-primary:       #3b82f6;
+  --color-primary-dark:  #2563eb;
+  --color-primary-light: #1e3a5f;
+  --color-primary-text:  #93c5fd;
+
+  /* Acento rojo (SOS) */
+  --color-sos:       #dc2626;
+  --color-sos-dark:  #b91c1c;
+  --color-sos-light: #1f0a0a;
+
+  /* Bordes */
+  --border-default: #1e2d45;
+  --border-hover:   #2d4060;
+  --border-focus:   #3b82f6;
+
+  /* Texto */
+  --text-primary:   #f0f6ff;
+  --text-secondary: #94a3b8;
+  --text-muted:     #4a6080;
+  --text-hint:      #2d4060;
+
+  /* Estado */
+  --color-success:       #22c55e;
+  --color-success-bg:    #052e16;
+  --color-success-border:#166534;
+  --color-error:         #f87171;
+  --color-error-bg:      #1f0a0a;
+  --color-error-border:  #3f1515;
+  --color-warning:       #fbbf24;
+  --color-warning-bg:    #1a1000;
+
+  /* Sidebar */
+  --sidebar-bg:     #0d1220;
+  --sidebar-border: #1a2745;
+  --sidebar-active: #1a2f55;
+  --sidebar-icon:   #3b82f6;
+
+  /* Header */
+  --header-bg:     #111827;
+  --header-border: #1e2d45;
+
+  /* Burbujas chat */
+  --bubble-me-bg:   #2563eb;
+  --bubble-me-text: #fff;
+  --bubble-other-bg:    #1a2236;
+  --bubble-other-text:  #e2e8f0;
+  --bubble-other-border:#1e2d45;
+
+  /* Cards pacientes */
+  --card-bg:     #111827;
+  --card-border: #1a2440;
+  --card-hover:  #152035;
+
+  /* Badge colores */
+  --badge-blue-bg:    #0a1a2e;
+  --badge-blue-text:  #60a5fa;
+  --badge-blue-border:#1e3a5f;
+  --badge-red-bg:     #1f0a0a;
+  --badge-red-text:   #f87171;
+  --badge-red-border: #3f1515;
+  --badge-purple-bg:  #1a0d2e;
+  --badge-purple-text:#c4b5fd;
+  --badge-purple-border:#3b1f6e;
+  --badge-green-bg:   #052e16;
+  --badge-green-text: #86efac;
+  --badge-green-border:#166534;
+
+  /* Modal */
+  --modal-overlay: rgba(0,0,0,0.75);
+  --modal-bg:      #111827;
+}
+
+/* ── MODO CLARO (blanco + azul) ── */
+[data-theme="light"] {
+  /* Fondos */
+  --bg-page:      #f0f4ff;
+  --bg-surface:   #ffffff;
+  --bg-elevated:  #f8faff;
+  --bg-hover:     #eef2ff;
+  --bg-input:     #ffffff;
+
+  /* Azul primario */
+  --color-primary:       #2563eb;
+  --color-primary-dark:  #1d4ed8;
+  --color-primary-light: #dbeafe;
+  --color-primary-text:  #1e40af;
+
+  /* Acento rojo (SOS) */
+  --color-sos:       #dc2626;
+  --color-sos-dark:  #b91c1c;
+  --color-sos-light: #fee2e2;
+
+  /* Bordes */
+  --border-default: #dde5f4;
+  --border-hover:   #bfcfec;
+  --border-focus:   #2563eb;
+
+  /* Texto */
+  --text-primary:   #0f172a;
+  --text-secondary: #475569;
+  --text-muted:     #94a3b8;
+  --text-hint:      #cbd5e1;
+
+  /* Estado */
+  --color-success:       #16a34a;
+  --color-success-bg:    #f0fdf4;
+  --color-success-border:#bbf7d0;
+  --color-error:         #dc2626;
+  --color-error-bg:      #fef2f2;
+  --color-error-border:  #fecaca;
+  --color-warning:       #d97706;
+  --color-warning-bg:    #fffbeb;
+
+  /* Sidebar */
+  --sidebar-bg:     #1e3a8a;
+  --sidebar-border: #1e40af;
+  --sidebar-active: #1d4ed8;
+  --sidebar-icon:   #93c5fd;
+
+  /* Header */
+  --header-bg:     #ffffff;
+  --header-border: #dde5f4;
+
+  /* Burbujas chat */
+  --bubble-me-bg:   #2563eb;
+  --bubble-me-text: #fff;
+  --bubble-other-bg:    #f1f5f9;
+  --bubble-other-text:  #0f172a;
+  --bubble-other-border:#dde5f4;
+
+  /* Cards pacientes */
+  --card-bg:     #ffffff;
+  --card-border: #dde5f4;
+  --card-hover:  #f0f4ff;
+
+  /* Badge colores */
+  --badge-blue-bg:    #dbeafe;
+  --badge-blue-text:  #1e40af;
+  --badge-blue-border:#bfdbfe;
+  --badge-red-bg:     #fee2e2;
+  --badge-red-text:   #991b1b;
+  --badge-red-border: #fecaca;
+  --badge-purple-bg:  #f3e8ff;
+  --badge-purple-text:#6b21a8;
+  --badge-purple-border:#e9d5ff;
+  --badge-green-bg:   #dcfce7;
+  --badge-green-text: #166534;
+  --badge-green-border:#bbf7d0;
+
+  /* Modal */
+  --modal-overlay: rgba(15,23,42,0.6);
+  --modal-bg:      #ffffff;
+}
+
+/* ── Transición suave al cambiar tema ── */
+*, *::before, *::after {
+  transition:
+    background-color 0.25s ease,
+    border-color     0.2s ease,
+    color            0.2s ease;
+}
+
+/* ── Aplicar variables al layout principal ── */
+body {
+  background: var(--bg-page);
+  color: var(--text-primary);
+}
+
+/* ── Overrides para modo claro en sidebar ── */
+[data-theme="light"] .sidebar {
+  background: var(--sidebar-bg) !important;
+}
+[data-theme="light"] .sidebar__logo-name { color: #fff !important; }
+[data-theme="light"] .sidebar__logo-sub  { color: #93c5fd !important; }
+[data-theme="light"] .sidebar__nav-btn   { color: #93c5fd !important; }
+[data-theme="light"] .sidebar__nav-btn--active {
+  background: var(--sidebar-active) !important;
+  color: #fff !important;
+}
+[data-theme="light"] .sidebar__nav-btn:hover:not(.sidebar__nav-btn--active) {
+  background: rgba(255,255,255,0.1) !important;
+  color: #fff !important;
+}
+[data-theme="light"] .sidebar__doctor-name { color: #fff !important; }
+[data-theme="light"] .sidebar__specialty   { color: #93c5fd !important; background: rgba(255,255,255,0.1) !important; }
+[data-theme="light"] .sidebar__logout      { color: #93c5fd !important; }
+[data-theme="light"] .sidebar__logout:hover { color: #fff !important; background: rgba(255,255,255,0.1) !important; }
+[data-theme="light"] .sidebar__avatar      { background: rgba(255,255,255,0.15) !important; border-color: rgba(255,255,255,0.2) !important; color: #fff !important; }
+[data-theme="light"] .sidebar__toggle      { color: #93c5fd !important; }
+[data-theme="light"] .sidebar__logo-icon   { background: #dc2626 !important; }
+
+/* ── Overrides dashboard modo claro ── */
+[data-theme="light"] .dashboard { background: var(--bg-page) !important; }
+[data-theme="light"] .dashboard-main { background: var(--bg-page) !important; }
+[data-theme="light"] .dashboard-header {
+  background: var(--header-bg) !important;
+  border-color: var(--border-default) !important;
+}
+[data-theme="light"] .dashboard-header__title { color: var(--text-primary) !important; }
+[data-theme="light"] .dashboard-content { background: var(--bg-page) !important; }
+
+[data-theme="light"] .patient-card {
+  background: var(--card-bg) !important;
+  border-color: var(--card-border) !important;
+}
+[data-theme="light"] .patient-card:hover {
+  background: var(--card-hover) !important;
+  border-color: var(--border-hover) !important;
+}
+[data-theme="light"] .patient-card__name  { color: var(--text-primary) !important; }
+[data-theme="light"] .patient-card__email { color: var(--text-secondary) !important; }
+[data-theme="light"] .patient-card__avatar {
+  background: var(--color-primary-light) !important;
+  border-color: var(--border-hover) !important;
+  color: var(--color-primary-dark) !important;
+}
+
+[data-theme="light"] .chat-panel__toggle {
+  background: var(--header-bg) !important;
+  border-color: var(--border-default) !important;
+  color: var(--text-secondary) !important;
+}
+[data-theme="light"] .chat-panel__list {
+  background: var(--header-bg) !important;
+  border-color: var(--border-default) !important;
+}
+[data-theme="light"] .chat-item { border-color: var(--border-default) !important; }
+[data-theme="light"] .chat-item:hover { background: var(--bg-hover) !important; }
+[data-theme="light"] .chat-item__name  { color: var(--text-primary) !important; }
+[data-theme="light"] .chat-item__code  { color: var(--text-muted) !important; }
+[data-theme="light"] .chat-item__avatar {
+  background: var(--color-primary-light) !important;
+  border-color: var(--border-default) !important;
+  color: var(--color-primary-dark) !important;
+}
+
+[data-theme="light"] .modal-dark { background: var(--modal-overlay) !important; }
+[data-theme="light"] .modal-dark__box {
+  background: var(--modal-bg) !important;
+  border-color: var(--border-default) !important;
+  box-shadow: 0 20px 60px rgba(15,23,42,0.2) !important;
+}
+[data-theme="light"] .modal-dark__title { color: var(--text-primary) !important; }
+[data-theme="light"] .modal-dark__desc  { color: var(--text-secondary) !important; }
+[data-theme="light"] .input-dark {
+  background: var(--bg-input) !important;
+  border-color: var(--border-default) !important;
+  color: var(--text-primary) !important;
+}
+[data-theme="light"] .input-dark::placeholder { color: var(--text-hint) !important; }
+
+/* Auth modo claro */
+[data-theme="light"] .auth-page  { background: var(--bg-page) !important; }
+[data-theme="light"] .auth-card  {
+  background: var(--bg-surface) !important;
+  border-color: var(--border-default) !important;
+  box-shadow: 0 8px 32px rgba(37,99,235,0.08) !important;
+}
+[data-theme="light"] .auth-logo__title { color: var(--text-primary) !important; }
+[data-theme="light"] .auth-logo__sub   { color: var(--text-secondary) !important; }
+[data-theme="light"] .auth-label  { color: var(--text-secondary) !important; }
+[data-theme="light"] .auth-input  {
+  background: var(--bg-input) !important;
+  border-color: var(--border-default) !important;
+  color: var(--text-primary) !important;
+}
+[data-theme="light"] .btn-google {
+  background: var(--bg-elevated) !important;
+  border-color: var(--border-default) !important;
+  color: var(--text-primary) !important;
+}
+[data-theme="light"] .auth-divider { color: var(--text-muted) !important; }
+[data-theme="light"] .auth-divider::before,
+[data-theme="light"] .auth-divider::after { background: var(--border-default) !important; }
+[data-theme="light"] .auth-footer { color: var(--text-secondary) !important; }
+[data-theme="light"] .forgot-box {
+  background: var(--modal-bg) !important;
+  border-color: var(--border-default) !important;
+}
+[data-theme="light"] .forgot-title { color: var(--text-primary) !important; }
+[data-theme="light"] .forgot-desc  { color: var(--text-secondary) !important; }
+
+/* Patient page modo claro */
+[data-theme="light"] .patient-page { background: var(--bg-page) !important; }
+[data-theme="light"] .patient-hero, [data-theme="light"] .medical-card,
+[data-theme="light"] .reminder-form, [data-theme="light"] .reminder-item {
+  background: var(--bg-surface) !important;
+  border-color: var(--border-default) !important;
+}
+[data-theme="light"] .patient-hero__name  { color: var(--text-primary) !important; }
+[data-theme="light"] .patient-hero__email { color: var(--text-secondary) !important; }
+[data-theme="light"] .patient-hero__avatar {
+  background: var(--color-primary-light) !important;
+  border-color: var(--border-hover) !important;
+  color: var(--color-primary-dark) !important;
+}
+[data-theme="light"] .chat-drawer {
+  background: var(--bg-surface) !important;
+  border-color: var(--border-default) !important;
+}
+[data-theme="light"] .chat-drawer__messages { background: var(--bg-elevated) !important; }
+[data-theme="light"] .bubble-other {
+  background: var(--bubble-other-bg) !important;
+  border-color: var(--bubble-other-border) !important;
+  color: var(--bubble-other-text) !important;
+}
+[data-theme="light"] .chat-input {
+  background: var(--bg-input) !important;
+  border-color: var(--border-default) !important;
+  color: var(--text-primary) !important;
+}
+[data-theme="light"] .form-input, [data-theme="light"] .form-select {
+  background: var(--bg-input) !important;
+  border-color: var(--border-default) !important;
+  color: var(--text-primary) !important;
+}
+[data-theme="light"] .back-btn   { color: var(--text-muted) !important; }
+[data-theme="light"] .reminder-item__title { color: var(--text-primary) !important; }

@@ -1,0 +1,252 @@
+/* ============================================================
+   SOS City — sections.css
+   Estilos para Recordatorios, Historial y Mi Perfil
+   dentro del DashboardPage
+   ============================================================ */
+
+/* ── Recordatorios ── */
+.reminders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+}
+
+.reminder-card {
+  background: #161b27;
+  border: 1px solid #1e2535;
+  border-radius: 12px;
+  padding: 16px;
+  transition: border-color 0.2s;
+}
+.reminder-card:hover { border-color: #2d3748; }
+
+.reminder-card__type {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.reminder-card__badge {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 20px;
+  letter-spacing: 0.04em;
+}
+.reminder-card__badge--med   { background: #7f1d1d; color: #fca5a5; border: 1px solid #991b1b; }
+.reminder-card__badge--habit { background: #2e1065; color: #c4b5fd; border: 1px solid #4c1d95; }
+.reminder-card__badge--meal  { background: #052e16; color: #86efac; border: 1px solid #166534; }
+
+.reminder-card__title  { color: #f1f5f9; font-weight: 600; font-size: 15px; margin-bottom: 4px; }
+.reminder-card__detail { color: #64748b; font-size: 12.5px; margin-bottom: 2px; display: flex; align-items: center; gap: 4px; }
+.reminder-card__motiv  { color: #475569; font-size: 12px; font-style: italic; margin-top: 6px; }
+
+.reminder-card__footer {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #1e2535;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.reminder-card__time  { color: #334155; font-size: 11px; }
+.reminder-card__doctor { color: #475569; font-size: 11px; }
+
+.reminders-section-title {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 20px 0 10px;
+}
+.reminders-section-title:first-child { margin-top: 0; }
+
+/* ── Historial ── */
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.history-item {
+  background: #161b27;
+  border: 1px solid #1e2535;
+  border-radius: 10px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  transition: border-color 0.2s;
+}
+.history-item:hover { border-color: #2d3748; }
+
+.history-item__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.history-item__dot--med   { background: #dc2626; box-shadow: 0 0 6px rgba(220,38,38,0.4); }
+.history-item__dot--habit { background: #7c3aed; box-shadow: 0 0 6px rgba(124,58,237,0.4); }
+.history-item__dot--meal  { background: #16a34a; box-shadow: 0 0 6px rgba(22,163,74,0.4); }
+
+.history-item__body   { flex: 1; }
+.history-item__title  { color: #f1f5f9; font-weight: 600; font-size: 14px; }
+.history-item__sub    { color: #64748b; font-size: 12px; margin-top: 2px; }
+.history-item__date   { color: #334155; font-size: 11px; flex-shrink: 0; }
+
+/* ── Mi Perfil ── */
+.profile-section {
+  max-width: 600px;
+}
+
+.profile-card {
+  background: #161b27;
+  border: 1px solid #1e2535;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+.profile-avatar-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #1e2535;
+}
+
+.profile-avatar {
+  width: 64px;
+  height: 64px;
+  background: #1e293b;
+  border: 2px solid #2d3748;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #dc2626;
+  font-weight: 700;
+  font-size: 26px;
+  flex-shrink: 0;
+}
+
+.profile-name     { color: #f1f5f9; font-weight: 700; font-size: 18px; }
+.profile-specialty { color: #64748b; font-size: 13px; margin-top: 2px; }
+.profile-email    { color: #475569; font-size: 12px; margin-top: 2px; }
+
+.profile-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.profile-info-item { display: flex; flex-direction: column; gap: 3px; }
+.profile-info-label { color: #475569; font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+.profile-info-value { color: #94a3b8; font-size: 13.5px; }
+.profile-info-value--empty { color: #334155; font-style: italic; }
+
+.profile-section-title {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+/* Editar perfil */
+.profile-edit-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.profile-field { display: flex; flex-direction: column; gap: 5px; }
+.profile-field--full { grid-column: 1 / -1; }
+
+.profile-label {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.profile-input {
+  background: #0f1117;
+  border: 1px solid #2d3748;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #f1f5f9;
+  font-size: 13.5px;
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+}
+.profile-input:focus { border-color: #4f46e5; }
+.profile-input::placeholder { color: #334155; }
+
+.profile-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #1e2535;
+}
+
+.btn-profile-save {
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  font-weight: 600;
+  font-size: 13.5px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family: inherit;
+}
+.btn-profile-save:hover:not(:disabled) { background: #4338ca; }
+.btn-profile-save:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-profile-edit {
+  background: #1e293b;
+  border: 1px solid #2d3748;
+  color: #94a3b8;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+.btn-profile-edit:hover { background: #253358; color: #f1f5f9; }
+
+.btn-profile-cancel {
+  background: none;
+  border: none;
+  color: #64748b;
+  font-size: 13.5px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: color 0.2s;
+}
+.btn-profile-cancel:hover { color: #94a3b8; }
+
+.profile-success {
+  background: #052e16;
+  border: 1px solid #166534;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #4ade80;
+  font-size: 13px;
+  margin-bottom: 14px;
+}

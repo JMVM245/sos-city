@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "S.O.S City",
+    "slug": "sos-city",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./src/assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#D32F2F"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.soscity.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "S.O.S City necesita tu ubicación para emergencias.",
+        "NSLocationAlwaysUsageDescription": "S.O.S City necesita tu ubicación para alertas de emergencia.",
+        "NSCameraUsageDescription": "S.O.S City necesita la cámara para tu foto de perfil.",
+        "NSPhotoLibraryUsageDescription": "S.O.S City necesita acceso a tus fotos para el perfil."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/adaptive-icon.png",
+        "backgroundColor": "#D32F2F"
+      },
+      "package": "com.soscity.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "CALL_PHONE"
+      ]
+    },
+    "web": {
+      "favicon": "./src/assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./src/assets/notification-icon.png",
+          "color": "#D32F2F"
+        }
+      ],
+      "expo-location",
+      "expo-image-picker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "TU_PROJECT_ID_AQUI"
+      }
+    }
+  }
+}

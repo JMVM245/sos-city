@@ -1,0 +1,405 @@
+/* ============================================================
+   SOS City — patient.css
+   Estilos de la página de detalle de paciente con chat panel
+   ============================================================ */
+
+/* ── Layout ── */
+.patient-page {
+  min-height: 100vh;
+  background: #0f1117;
+  padding: 24px;
+}
+
+.patient-inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #475569;
+  font-size: 13.5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.2s;
+  font-family: inherit;
+  padding: 0;
+}
+.back-btn:hover { color: #94a3b8; }
+
+/* ── Card paciente ── */
+.patient-hero {
+  background: #161b27;
+  border: 1px solid #1e2535;
+  border-radius: 14px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.patient-hero__avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #1e293b;
+  border: 2px solid #2d3748;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #dc2626;
+  font-weight: 700;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.patient-hero__name  { color: #f1f5f9; font-weight: 700; font-size: 17px; margin: 0 0 2px; }
+.patient-hero__email { color: #64748b; font-size: 13px; }
+.patient-hero__tags  { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+
+.tag-sm { font-size: 11px; padding: 3px 8px; border-radius: 20px; }
+.tag-red    { background: #1f0a0a; color: #f87171; border: 1px solid #3f1515; }
+.tag-blue   { background: #0a1020; color: #60a5fa; border: 1px solid #1e3a5f; }
+.tag-yellow { background: #1a1000; color: #fbbf24; border: 1px solid #3d2800; }
+
+/* ── Botón chat ── */
+.btn-chat-hero {
+  margin-left: auto;
+  background: #1e293b;
+  border: 1px solid #2d3748;
+  color: #818cf8;
+  border-radius: 10px;
+  padding: 9px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.btn-chat-hero:hover,
+.btn-chat-hero--active {
+  background: #253358;
+  border-color: #818cf8;
+  color: #a5b4fc;
+}
+
+/* ── Panel chat desplegable ── */
+.chat-drawer {
+  background: #161b27;
+  border: 1px solid #1e2535;
+  border-radius: 14px;
+  margin-bottom: 16px;
+  overflow: hidden;
+  animation: slideDown 0.25s ease;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.chat-drawer__header {
+  padding: 12px 16px;
+  border-bottom: 1px solid #1e2535;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chat-drawer__title {
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.chat-drawer__typing {
+  color: #4ade80;
+  font-size: 12px;
+}
+
+.chat-drawer__messages {
+  height: 320px;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chat-drawer__empty {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #334155;
+  font-size: 13px;
+}
+
+/* Burbuja del médico (derecha) */
+.bubble-me {
+  align-self: flex-end;
+  max-width: 70%;
+  background: #dc2626;
+  color: #fff;
+  border-radius: 14px 14px 2px 14px;
+  padding: 10px 14px;
+}
+
+/* Burbuja del paciente (izquierda) */
+.bubble-other {
+  align-self: flex-start;
+  max-width: 70%;
+  background: #1e293b;
+  border: 1px solid #2d3748;
+  color: #e2e8f0;
+  border-radius: 14px 14px 14px 2px;
+  padding: 10px 14px;
+}
+
+.bubble__sender {
+  font-size: 11px;
+  font-weight: 600;
+  color: #818cf8;
+  margin-bottom: 3px;
+}
+
+.bubble__text { font-size: 13.5px; line-height: 1.5; }
+
+.bubble__time {
+  font-size: 10px;
+  margin-top: 4px;
+  text-align: right;
+}
+.bubble-me    .bubble__time { color: rgba(255,255,255,0.6); }
+.bubble-other .bubble__time { color: #475569; }
+
+/* Input del chat */
+.chat-drawer__input-row {
+  padding: 12px 16px;
+  border-top: 1px solid #1e2535;
+  display: flex;
+  gap: 8px;
+}
+
+.chat-input {
+  flex: 1;
+  background: #0f1117;
+  border: 1px solid #2d3748;
+  border-radius: 8px;
+  padding: 9px 14px;
+  color: #f1f5f9;
+  font-size: 13.5px;
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: inherit;
+}
+.chat-input:focus { border-color: #dc2626; }
+.chat-input::placeholder { color: #334155; }
+
+.chat-send-btn {
+  background: #dc2626;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 18px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family: inherit;
+}
+.chat-send-btn:hover:not(:disabled) { background: #b91c1c; }
+.chat-send-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* ── Info médica ── */
+.medical-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.medical-card {
+  background: #161b27;
+  border: 1px solid #1e2535;
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.medical-card__title { font-size: 12px; font-weight: 700; margin-bottom: 6px; }
+.medical-card__title--yellow { color: #fbbf24; }
+.medical-card__title--red    { color: #f87171; }
+.medical-card__body { color: #94a3b8; font-size: 13px; }
+
+/* ── Botones agregar ── */
+.action-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.btn-medication {
+  background: #7f1d1d;
+  border: 1px solid #991b1b;
+  color: #fca5a5;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family: inherit;
+}
+.btn-medication:hover { background: #991b1b; }
+
+.btn-habit {
+  background: #2e1065;
+  border: 1px solid #4c1d95;
+  color: #c4b5fd;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family: inherit;
+}
+.btn-habit:hover { background: #3b0764; }
+
+/* ── Formulario recordatorio ── */
+.reminder-form {
+  background: #161b27;
+  border: 1px solid #2d3748;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 16px;
+  animation: slideDown 0.2s ease;
+}
+
+.reminder-form__title {
+  color: #f1f5f9;
+  font-weight: 700;
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+
+.form-field { margin-bottom: 10px; }
+
+.form-input {
+  width: 100%;
+  background: #0f1117;
+  border: 1px solid #2d3748;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #f1f5f9;
+  font-size: 13.5px;
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+.form-input:focus { border-color: #4f46e5; }
+.form-input::placeholder { color: #334155; }
+
+.form-select {
+  background: #0f1117;
+  border: 1px solid #2d3748;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #f1f5f9;
+  font-size: 13.5px;
+  outline: none;
+  font-family: inherit;
+}
+
+.form-row { display: flex; gap: 8px; }
+
+.form-actions { display: flex; gap: 10px; margin-top: 14px; align-items: center; }
+
+.btn-save {
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  font-weight: 600;
+  font-size: 13.5px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family: inherit;
+}
+.btn-save:hover:not(:disabled) { background: #4338ca; }
+.btn-save:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-cancel {
+  background: none;
+  border: none;
+  color: #64748b;
+  font-size: 13.5px;
+  cursor: pointer;
+  transition: color 0.2s;
+  font-family: inherit;
+}
+.btn-cancel:hover { color: #94a3b8; }
+
+/* ── Secciones de recordatorios ── */
+.reminder-section { margin-bottom: 20px; }
+
+.reminder-section__title {
+  color: #94a3b8;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.reminder-section__count { color: #475569; font-weight: 400; }
+
+.reminder-empty { color: #334155; font-size: 13px; font-style: italic; }
+
+.reminder-item {
+  background: #161b27;
+  border: 1px solid #1e2535;
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 8px;
+  transition: border-color 0.2s;
+}
+.reminder-item:hover { border-color: #2d3748; }
+
+.reminder-item__body { flex: 1; }
+.reminder-item__title { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+.reminder-item--med  .reminder-item__title { color: #fca5a5; }
+.reminder-item--habit .reminder-item__title { color: #c4b5fd; }
+
+.reminder-item__detail { color: #64748b; font-size: 12px; margin-bottom: 2px; }
+.reminder-item__motiv  { color: #475569; font-size: 12px; font-style: italic; }
+.reminder-item__time   { color: #334155; font-size: 11px; margin-top: 6px; }
+
+.btn-delete {
+  background: none;
+  border: none;
+  color: #334155;
+  cursor: pointer;
+  font-size: 15px;
+  transition: color 0.2s;
+  padding: 2px;
+  flex-shrink: 0;
+}
+.btn-delete:hover { color: #f87171; }

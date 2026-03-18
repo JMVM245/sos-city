@@ -1,0 +1,133 @@
+/* ============================================================
+   SOS City — admin.css
+   Estilos específicos del panel de administración
+   Requiere: variables.css y components.css importados antes
+   ============================================================ */
+
+/* ── Layout admin ── */
+.admin-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0e7ff 0%, #f0fdf4 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-md);
+}
+
+.admin-container {
+  background: var(--color-surface);
+  border-radius: var(--radius-xl);
+  padding: var(--space-2xl);
+  width: 100%;
+  max-width: 560px;
+  box-shadow: var(--shadow-lg);
+}
+
+/* ── Header admin ── */
+.admin-header {
+  text-align: center;
+  margin-bottom: var(--space-xl);
+}
+.admin-header-icon {
+  width: 64px; height: 64px;
+  background: var(--color-admin-light);
+  border-radius: var(--radius-full);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto var(--space-md);
+  font-size: 1.75rem;
+}
+.admin-header h1 {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--color-text-dark);
+  margin: 0 0 var(--space-xs);
+}
+.admin-header p {
+  color: var(--color-text-mid);
+  font-size: var(--font-size-sm);
+  margin: 0;
+}
+
+/* ── Sección de códigos ── */
+.admin-section { margin-bottom: var(--space-xl); }
+.admin-section-title {
+  font-size: var(--font-size-base);
+  font-weight: 700;
+  color: var(--color-text-dark);
+  margin-bottom: var(--space-md);
+  padding-bottom: var(--space-sm);
+  border-bottom: 2px solid var(--color-admin-light);
+}
+
+/* ── Código generado ── */
+.code-box {
+  background: var(--color-admin-light);
+  border: 2px dashed var(--color-admin-primary);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  text-align: center;
+  margin-bottom: var(--space-md);
+}
+.code-box .code-value {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: var(--color-admin-dark);
+  font-family: monospace;
+}
+.code-box .code-label {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-mid);
+  margin-top: var(--space-xs);
+}
+
+/* ── Lista de códigos ── */
+.code-list { display: flex; flex-direction: column; gap: var(--space-sm); }
+.code-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-sm) var(--space-md);
+  background: var(--color-bg);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+}
+.code-item-value {
+  font-family: monospace;
+  font-weight: 600;
+  font-size: var(--font-size-base);
+  color: var(--color-text-dark);
+  letter-spacing: 0.1em;
+}
+.code-item-used {
+  opacity: 0.5;
+}
+.code-item-meta {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-mid);
+}
+
+/* ── Stats admin ── */
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+.stat-card {
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  text-align: center;
+  border: 1px solid var(--color-border);
+}
+.stat-value {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--color-admin-primary);
+}
+.stat-label {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-mid);
+  margin-top: var(--space-xs);
+}
